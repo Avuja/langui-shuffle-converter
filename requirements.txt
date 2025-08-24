@@ -1,0 +1,14 @@
+# LangUI to Shuffle.dev Converter
+# No external dependencies required - uses Python standard library only
+#
+# This file is included for completeness and to document that
+# the converter intentionally has no external dependencies.
+#
+# Required: Python 3.6+
+#
+# If you want to extend the converter with additional features,
+# you might consider adding:
+#
+# beautifulsoup4==4.12.3  # For HTML parsing
+# requests==2.31.0        # For HTTP requests
+# lxml==5.1.0            # For XML/HTML processing
