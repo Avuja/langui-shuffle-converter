@@ -55,6 +55,8 @@ python converter.py --list
 2. ZIP the contents of the `output/` directory
 3. Upload via Shuffle.dev's Custom Components section
 
+<img width="1356" height="1232" alt="image" src="https://github.com/user-attachments/assets/ef6c4de0-361c-416d-927f-7dfb1705711f" />
+
 ## 📁 Project Structure
 
 ```
@@ -107,6 +109,8 @@ Components are named with clear prefixes for easy identification:
 - `LangUI - Buttons 1`
 - `LangUI - Cards 2 (Dark)`
 - `LangUI - Sidebars 3`
+
+  <img width="347" height="361" alt="image" src="https://github.com/user-attachments/assets/13fabe96-d642-4eb2-9a6f-8783af93f7c3" />
 
 ## ⚠️ Important Notes
 
