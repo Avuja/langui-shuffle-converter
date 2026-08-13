@@ -1,3 +1,5 @@
+
+
 # LangUI to Shuffle.dev Converter
 
 A simple converter that transforms LangUI Tailwind components into Shuffle.dev compatible format. This tool demonstrates the critical discovery that **all components must be wrapped in a single root element** for Shuffle.dev compatibility.
@@ -46,6 +48,9 @@ python converter.py --categories buttons cards alerts
 
 # List available categories
 python converter.py --list
+
+# Specify custom output directory
+python converter.py --output my-components
 ```
 
 ### 3. Upload to Shuffle.dev
